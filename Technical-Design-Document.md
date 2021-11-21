@@ -72,8 +72,9 @@ Firebase analytic ini berfungsi untuk developer melakukan tracking pada aktivita
 
 ## 4. Technical Design
 ### 4.1 Class diagram
+[https://imgur.com/a/H7snO2Y]
 ### 4.2 Activity diagram
-
+[https://imgur.com/a/3JtDgWs]
 ## Administrative Data
 * Firebase Account : visuvius7@gmail.com (Firebase menggunakan email ini)
 * Github : Muhammad Rizki Alamsyah (Repository owner)
